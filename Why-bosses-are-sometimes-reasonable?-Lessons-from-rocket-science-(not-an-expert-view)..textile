@@ -1,3 +1,5 @@
+[[https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAwQAAAAJGRmNGYwMGNiLTQ3NjMtNGM2Ny05ZTBmLTRlOWQ2NzBiYzIxMQ.png|alt=AAEAAQAAAAAAAAwQAAAAJGRmNGYwMGNiLTQ3NjMtNGM2Ny05ZTBmLTRlOWQ2NzBiYzIxMQ]]
+
 Disclaimer : Entire argument is about "nature of design which thrives on little bit of imperfection to save time or bandwidth".
 
 Above image will let you calculate risk but metrics are Simplicity, Margin, Flexibility, Robustness, Situational awareness, Control. "Apply all this metrics to interfaces one sees in ones life and might get technical ideas and feel of improvements in technical design".
